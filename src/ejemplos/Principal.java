@@ -8,7 +8,7 @@ public class Principal {
 		
 		Alumno alumno2 = new Alumno("LOLA PEREZ", "332255B", "1DAM", 20);
 		
-		Alumno alumno3 = new Alumno("ADRIAN", "221538A","1ESO");
+		Alumno alumno3 = new Alumno("ADRIAN", "221538A","1ESO", 13);
 		
 		alumno1.setCurso( "2DAM");
 		

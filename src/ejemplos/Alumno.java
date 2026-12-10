@@ -3,7 +3,7 @@ package ejemplos;
 public class Alumno {
 	
 	private static final int NUMERO_DE_MODULOS = 8;
-	private static final int EDAD_POR_DEFECTO = 13;
+	private static final int EDAD_MINIMA = 13;
 	private static final String[] ASIGNATURAS= {"PROG","BD","END","LM","SIS","DIG","SOS"};
 	//Atributos
 	
@@ -17,16 +17,16 @@ public class Alumno {
 	// Inicializar los atributos
 	
 	public Alumno ( String paramNombre, String paramDni, String paramCurso, int paramEdad) {
-		nombre = paramNombre;
-		dni = paramDni;
-		curso = paramCurso;
-		edad = paramEdad;
-	}
-	public Alumno ( String paramNombre, String paramDni, String paramCurso) {
-		nombre = paramNombre;
-		dni = paramDni;
-		curso = paramCurso;
-		edad = EDAD_POR_DEFECTO;
+		if (edad < EDAD_MINIMA) {
+			//PROPAGAR UN ERROR
+			System.out.println("Edad incorrecta");//ESTO ES PROVISIONAL
+		}	else {
+			nombre = paramNombre;
+			dni = paramDni;
+			curso = paramCurso;
+			edad = paramEdad;
+		}
+		
 	}
 	public void setCurso (String nuevoCurso ) {
 		curso = nuevoCurso;
