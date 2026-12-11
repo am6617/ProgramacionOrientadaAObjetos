@@ -1,10 +1,14 @@
 package relacion6;
-
+import java.util.Scanner;
 public class PrincipalRectangulo {
-
+	private static Scanner teclado = new Scanner (System.in);
 	public static void main(String[] args) {
-		Rectangulo r1 = new Rectangulo();
-		Rectangulo r2 = new Rectangulo(7,8);
+		Rectangulo rectangulo;
+		rectangulo = crearRectangulo();
+	}
+
+	private static Rectangulo crearRectangulo() {
+		
 	}
 
 }
